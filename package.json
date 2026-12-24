@@ -1,0 +1,17 @@
+{
+  "name": "bewerbungs-tracker",
+  "version": "1.0.0",
+  "description": "Kleine Web-App, um Bewerbungen und Nachfass-Termine zu verwalten",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

@@ -1,0 +1,20 @@
+:root { --blau: #17518f; --linie: #d5dae0; --warnung: #fff1cc; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #1f2730; background: #f5f7f9; }
+main { max-width: 960px; margin: 0 auto; padding: 32px 20px; }
+h1 { margin: 0; }
+form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-top: 24px; }
+form label { flex: 1 1 180px; font-size: 14px; }
+input:not([type=checkbox]), select, button { font: inherit; padding: 8px 10px; border: 1px solid var(--linie); border-radius: 6px; background: #fff; }
+form input { display: block; width: 100%; }
+form button { background: var(--blau); border-color: var(--blau); color: #fff; cursor: pointer; }
+#meldung { min-height: 1.5em; margin: 8px 0; color: #a3221b; }
+table { width: 100%; margin-top: 12px; border-collapse: collapse; background: #fff; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--linie); }
+tr.nachfassen { background: var(--warnung); }
+td button { color: #a3221b; cursor: pointer; }
+@media (max-width: 640px) {
+  thead { display: none; }
+  tr { display: block; padding: 8px 0; border-bottom: 1px solid var(--linie); }
+  td { display: block; padding: 4px 12px; border: 0; }
+}

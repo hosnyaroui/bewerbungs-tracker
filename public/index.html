@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bewerbungs-Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Bewerbungs-Tracker</h1>
+    <p id="uebersicht" aria-live="polite"></p>
+
+    <form id="formular">
+      <label>Firma <input name="firma" required></label>
+      <label>Stelle <input name="stelle" required></label>
+      <label>Gesendet am <input name="gesendet_am" type="date"></label>
+      <button>Hinzufügen</button>
+    </form>
+    <p id="meldung" role="alert"></p>
+
+    <label class="filter"><input type="checkbox" id="nur-nachfassen"> Nur Bewerbungen zum Nachfassen</label>
+    <table>
+      <thead><tr><th>Firma</th><th>Stelle</th><th>Gesendet</th><th>Status</th><th></th></tr></thead>
+      <tbody id="liste"></tbody>
+    </table>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
